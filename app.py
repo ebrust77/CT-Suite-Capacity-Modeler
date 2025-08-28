@@ -314,11 +314,11 @@ The model checks feasibility of new lot starts on a cadence and blocks starts wh
 
 with st.expander("Model scope & key simplifying assumptions (click to expand)", expanded=True):
     st.markdown("""
-- **Process type:** Autologous cell therapy.
+- **Process type:** Allogeneic cell therapy.
 - **Cycle length:** Defaults to **6 months (180 days)**.
 - **Processing days:** **20** discrete processing/touch days per lot, **evenly spaced** across the cycle.
 - **Session:** Each processing day is a **6‑hour** session needing **4 operators**.
-- **Incubation:** Each lot requires **4 shelves** for the entire cycle. Shelves live on incubators; default **8 incubators × 4 shelves** each (total 32 shelves).
+- **Incubation:** Each lot requires **4 shelves** for the entire cycle. Shelves are in incubators; default **8 incubators × 4 shelves** each (total 32 shelves).
 - **Rooms:** Adjustable cleanroom count. In **Dedicated** mode, each lot ties up one room for the full cycle. In **Ballroom** mode, rooms are shared.
 - **Staffing cap:** Max sessions/day limited by ⌊available operators / operators per session⌋.
 - **Daily session cap:**
